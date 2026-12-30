@@ -1,6 +1,6 @@
 # Domoticz plugin: BYD EV
 
-Leest en bedient een BYD via [pyBYD](https://github.com/jkaberg/pyBYD) (getest met versie 0.0.98; nog niet elke functie is op een echte auto geverifieerd).
+Leest en bedient een BYD via [pyBYD](https://github.com/jkaberg/pyBYD) (getest met versie 0.0.100; nog niet elke functie is op een echte auto geverifieerd).
 
 > **Let op:** dit is een onofficieel hobbyproject, niet verbonden aan BYD. Het gebruikt een niet-officiële koppeling met de BYD-cloud via een alpha-library. Gebruik op eigen risico, zeker bij het bedienen van de auto.
 
